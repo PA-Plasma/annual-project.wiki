@@ -1,4 +1,4 @@
-# Workflow GIT
+# GIT
 
 ## Branches
 * master 
