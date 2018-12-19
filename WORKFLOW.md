@@ -6,15 +6,15 @@
 * dev
 * feat, fix, doc etc
 
-### Checkout et merge
+## Checkout et merge
 
 * Il faut toujours **checkout** depuis **peprod** qui est la branche stable.
 * Les commits sont autorisés uniquement sur les branche de *feature* et *dev (hotfix mineurs seulement)*.
 * Les merge s'effectue toujours dans le sens ci-dessous : `feature > dev > preprod > master`
 
-### Nomenclature
+## Nomenclature
 
-#### Branches
+### Branches
 Les noms de branche de feature doivent respecter cette nomenclature : 
 
 ```
@@ -23,7 +23,7 @@ Les noms de branche de feature doivent respecter cette nomenclature :
 Les labels peuvent être `feat`, `fix`, `doc` etc.
 Exemple : `feat/webpack`
 
-#### Commits
+### Commits
 Les noms de commits doivent respecter cette nomenclature : 
 ```
 {feature-name}: What i do
@@ -33,7 +33,7 @@ Il vaut mieux **privilégier un grand nombre de petits commits** plutôt que seu
 
 Exemple : `webpack:  Init webpack`, `webpack: Adapt webpack configuration`, `webpack: Fix webpack folders`
 
-#### Pull Request
+### Pull Request
 Les nom des pull request doivent respecter cette nomenclature : 
 ```
 MERGE: {origin_branch_name} into {destination_branch_name}
