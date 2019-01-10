@@ -1,3 +1,8 @@
+# Install
+* Lunch docker containers `$ docker-compose up -d`
+* Create database `$ php bin/console doctrine:database:create`
+* Update doctrine schema `$ php bin/console doctrine:schema:update`
+
 # Webpack et Yarn
 * compile assets once `$ yarn encore dev`
 * or, recompile assets automatically when files change `$ yarn encore dev --watch`
