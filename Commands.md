@@ -2,7 +2,7 @@
 * Lunch docker containers `$ docker-compose up -d`
 * Install composer `$ composer install`
 * Create database `$ php bin/console doctrine:database:create`
-* Update doctrine schema `$ php bin/console doctrine:schema:update`
+* Update doctrine schema `$ php bin/console doctrine:schema:update --force`
 
 # Webpack et Yarn
 * compile assets once `$ yarn encore dev`
