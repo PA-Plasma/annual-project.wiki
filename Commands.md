@@ -1,5 +1,6 @@
 # Install
 * Lunch docker containers `$ docker-compose up -d`
+* Install composer `$ composer install`
 * Create database `$ php bin/console doctrine:database:create`
 * Update doctrine schema `$ php bin/console doctrine:schema:update`
 
