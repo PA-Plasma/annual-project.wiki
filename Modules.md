@@ -1,4 +1,3 @@
-## Modules
 Les controllers des modules doivent suivre cette logique
 - nom : **nomDuModule**ModuleController
 - namespace : `App\Controller\Modules\`
