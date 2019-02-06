@@ -14,7 +14,7 @@ Les Modules sont représentés en base par une entité qui fait office de table 
 
 Les repositories doivent aussi suivre une logique : 
 
-- nom : Module**NomDuModule**
+- nom : Module**NomDuModule**Repository
 - namespace : `App\Repository\Modules`
 
 ## `FactoryModules`
