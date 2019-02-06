@@ -12,6 +12,10 @@ Les Modules sont représentés en base par une entité qui fait office de table 
   - `SoftDeletedTrait`
   - `TimeStampableTrait`
 
+Les repositories doivent aussi suivre une logique : 
+
+- nom : Module**NomDuModule**
+- namespace : `App\Repository\Modules`
 
 ## `FactoryModules`
 
