@@ -10,4 +10,7 @@
 * or, recompile assets automatically when files change `$ yarn encore dev --watch`
 * on deploy, create a production build `$ yarn encore production`
 
+# Use project
+* Create user : `$ php bin/console user:create`
+* Promote user : `$ php bin/console user:promote`
 
