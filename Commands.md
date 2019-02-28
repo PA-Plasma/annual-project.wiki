@@ -10,6 +10,9 @@
 * or, recompile assets automatically when files change `$ yarn encore dev --watch`
 * on deploy, create a production build `$ yarn encore production`
 
+# Database
+* drop the entire database `$ php bin/console doctrine:database:drop --force` **be carefull it will erase all tables content**
+
 # Use project
 * Create user : `$ php bin/console user:create`
 * Promote user : `$ php bin/console user:promote`
